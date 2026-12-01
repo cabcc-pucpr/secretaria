@@ -10,5 +10,6 @@ Este é o sistema da Secretaria Geral do Centro Acadêmico de Ciência da Comput
 * [Reuniões](reunioes/)
 * [Resoluções](resolucoes/)
 * [Portarias](portarias/)
+* [Editais](editais/)
 
 Todo o conteúdo publicado aqui é de todos os direitos reservados do CABCC. Os termos estão na [licença](LICENSE).

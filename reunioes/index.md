@@ -5,6 +5,6 @@ title: Reuniões
 
 # Reuniões
 
-Aqui ficam os registros das reuniões do CABCC: a pauta, as propostas, quem participou e o que foi tratado e decidido.
+As reuniões constituem a instância deliberativa e de alinhamento da gestão do CABCC. Seus registros documentam formalmente os membros presentes, as pautas em discussão, os encaminhamentos e as decisões tomadas para a condução do Centro Acadêmico.
 
-Por enquanto, não há nada aqui.
+- [Ata de Reunião – 08/11/2026](Ata_de_Reuniao_08-11-2026.pdf)
